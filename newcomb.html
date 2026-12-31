@@ -3,22 +3,19 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Newcomb Problem Simulator · Ellis Riggsbee</title>
+  <title>Newcomb Problem Simulator, Ellis Riggsbee</title>
   <meta name="description" content="An interactive simulator for Newcomb's problem, by Ellis Riggsbee." />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@400;500;600&display=swap" />
-  <link rel="stylesheet" href="styles.css?v=biv-toggle-spacing" />
+  <link rel="stylesheet" href="styles.css?v=academic-2" />
   <style>
     /* ---- Simulator "console" (web port of the original Python program) ---- */
     .console {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 16px;
+      border-radius: 0;
       padding: 8px;
       margin: 22px 0;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+      box-shadow: none;
     }
     .screen {
       max-height: 460px;
@@ -42,7 +39,7 @@
     .numrow { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
     .numrow input {
       font: inherit; padding: 9px 12px; width: 130px;
-      border: 1px solid var(--border); border-radius: 9px;
+      border: 1px solid var(--border); border-radius: 3px;
       background: var(--bg); color: var(--text);
     }
     .btn.choice { background: transparent; color: var(--accent); border: 1px solid var(--accent); text-align: left; }
@@ -51,18 +48,22 @@
 </head>
 <body class="newcomb-page">
 
-  <nav class="nav">
+  <nav class="nav" aria-label="Main navigation">
     <div class="wrap">
-      <span class="brand"><a href="index.html?fresh=site-current" style="color:inherit;">Ellie Riggsbee</a></span>
+      <span class="brand"><a href="index.html">Ellie Riggsbee</a></span>
       <ul>
-        <li><a href="fun.html">← Back to Fun</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="fun.html" aria-current="page">Fun</a></li>
+        <li><a href="cv.pdf" target="_blank" rel="noopener">CV</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
     </div>
   </nav>
 
   <section class="hero">
     <div class="wrap">
-      <span class="pill">Decision Theory</span>
       <h1>The Newcomb Problem Simulator</h1>
       <p class="tagline">
         This is my first computer program and final project for Stanford's
@@ -90,7 +91,7 @@
 
   <footer>
     <div class="wrap">
-      <p><a class="link" href="fun.html">← Back to Fun</a></p>
+      <p>Ellis Riggsbee, copyright 2026, built with plain HTML and CSS</p>
     </div>
   </footer>
 

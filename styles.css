@@ -847,3 +847,21 @@ footer p {
     animation: none;
   }
 }
+
+/* Consistent layouts for the interior pages */
+.entry { margin: 0 0 32px; padding: 0; }
+.entry h2 { margin-top: 32px; }
+.entry:first-child h2 { margin-top: 0; }
+.entry p:last-child { margin-bottom: 0; }
+.about-columns { display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 48px; align-items: start; }
+.about-columns .about-photo { width: 250px; height: auto; }
+.about-copy p { font-size: 1.15rem; line-height: 1.7; }
+.hero .tagline { color: var(--text); }
+@media (max-width: 760px) {
+  .about-columns { grid-template-columns: minmax(0, 1fr) 210px; gap: 30px; }
+}
+@media (max-width: 600px) {
+  .about-columns { display: flex; flex-direction: column; }
+  .about-columns .about-photo { width: 230px; }
+  .about-copy p { font-size: 1.08rem; }
+}

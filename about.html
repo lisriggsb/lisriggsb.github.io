@@ -3,19 +3,16 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>About · Ellis Riggsbee</title>
+  <title>About, Ellis Riggsbee</title>
   <meta name="description" content="About Ellis Riggsbee, PhD student in philosophy." />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@400;500;600&display=swap" />
-  <link rel="stylesheet" href="styles.css?v=biv-toggle-spacing" />
+  <link rel="stylesheet" href="styles.css?v=academic-2" />
 </head>
 <body class="about-page">
 
-  <nav class="nav">
+  <nav class="nav" aria-label="Main navigation">
     <div class="wrap">
-      <span class="brand"><a href="index.html?fresh=site-current" style="color:inherit;">Ellie Riggsbee</a></span>
+      <span class="brand"><a href="index.html">Ellie Riggsbee</a></span>
       <ul>
         <li><a href="about.html" aria-current="page">About</a></li>
         <li><a href="research.html">Research</a></li>
@@ -27,15 +24,13 @@
     </div>
   </nav>
 
-  <section class="about-hero">
-    <div class="wrap about-layout">
-      <div class="about-aside">
-        <div class="about-heading">
-          <span class="pill">PhD Student · Philosophy</span>
+  <section class="hero">
+    <div class="wrap">
           <h1>About</h1>
         </div>
-        <img class="about-photo" src="about-photo.png?v=public-talk" alt="Ellis &ldquo;Ellie&rdquo; Riggsbee" />
-      </div>
+  </section>
+  <section class="about-content" style="padding-top:0;">
+    <div class="wrap about-columns">
       <div class="about-copy">
         <p>
           Hello! I'm a second-year (2026-27) philosophy Ph.D. student at the
@@ -67,12 +62,13 @@
           retro tech.
         </p>
       </div>
+      <aside class="about-aside"><img class="about-photo" src="about-photo.png?v=public-talk" alt="Ellis &ldquo;Ellie&rdquo; Riggsbee" /></aside>
     </div>
   </section>
 
   <footer>
     <div class="wrap">
-      <p>© <span id="year"></span> Ellis Riggsbee · Built with plain HTML &amp; CSS.</p>
+      <p>Ellis Riggsbee, copyright 2026, built with plain HTML and CSS</p>
     </div>
   </footer>
 
@@ -94,10 +90,6 @@
       </svg>
     </div>
   </div>
-
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
   <script src="cursor.js?v=biv-toggle-spacing"></script>
   <script src="brainvat.js"></script>
 </body>
